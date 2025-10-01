@@ -1,0 +1,52 @@
+.header{
+    background-image: url('../images/mobile/image-hero.jpg');
+    background-position: center;
+    background-size: cover;
+    padding-top: 25rem;
+    padding-bottom: 30rem;
+    padding-left: var(--space-400);
+    padding-right: var(--space-400);
+    
+}
+
+.header__content{
+    border: 2px solid var(--clr-primary-white);
+}
+
+.header__title{
+    font-size: var(--fs-875);
+    font-family: var(--ff-josefin);
+    font-weight: var(--fw-josefin-light);
+    color: var(--clr-primary-white);
+    text-transform: uppercase;
+    padding: var(--space-300) var(--space-500);
+    padding-top: var(--space-500);
+    line-height: var(--space-700);
+}
+
+@media (min-width:40rem) {
+
+    .header{
+        background-image: url('../images/desktop/image-hero.jpg');
+        padding-left: 0 ;
+        padding-right: 0;
+        padding-top: 20rem;
+        padding-bottom: 15rem;
+    }
+    .header__wrapper{
+        width: 100%;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .header__content{
+        max-width: 550px;
+    }
+
+    .header__title{
+        font-size: var(--fs-1200);
+        line-height: var(--space-1000);
+        padding: var(--space-400) var(--space-700);
+        padding-top: var(--space-600);
+    }
+}

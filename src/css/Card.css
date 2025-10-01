@@ -1,0 +1,22 @@
+.card{
+    position: relative;
+}
+
+.card__img{
+    filter: brightness(70%);
+}
+
+.card__title{
+    position: absolute;
+    z-index: 1;
+    color: var(--clr-primary-white);
+    font-size: var(--fs-600);
+    border-color: red;
+    bottom: var(--space-400);   /* odległość od dolnej krawędzi .card */
+    left: var(--space-400);
+    line-height: var(--space-500);
+}
+
+@media (min-width:40rem) {
+    
+}
